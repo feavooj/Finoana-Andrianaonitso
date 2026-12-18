@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agrow-leaf: #4DB67E;
+  --color-agrow-ink: #181D19;
+  --color-success: #1E8E5A;
+  --color-on-success: #121212;
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-info: #0369A1;
+  --color-on-info: #FFFFFF;
+
+  --color-light-primary: #00643C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #237E51;
+  --color-light-on-primary-container: #CEFFDD;
+  --color-light-secondary: #466551;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C5E8CE;
+  --color-light-on-secondary-container: #183625;
+  --color-light-tertiary: #8E3C44;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #AC545B;
+  --color-light-on-tertiary-container: #FFF0F0;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F6FBF4;
+  --color-light-on-background: #181D19;
+  --color-light-surface: #F6FBF4;
+  --color-light-surface-dim: #D7DBD5;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5EE;
+  --color-light-surface-container: #EBEFE9;
+  --color-light-surface-container-high: #E5E9E3;
+  --color-light-surface-container-highest: #DFE4DD;
+  --color-light-on-surface: #181D19;
+  --color-light-surface-variant: #DAE5DA;
+  --color-light-on-surface-variant: #3F4941;
+  --color-light-outline: #6F7A71;
+  --color-light-outline-variant: #BEC9BF;
+  --color-light-inverse-surface: #2D322D;
+  --color-light-inverse-on-surface: #EEF2EB;
+  --color-light-inverse-primary: #81D8A3;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Rubik", sans-serif;
+  --font-headline: "Rubik", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+
+  --ease-state-change: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-surface-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+}
+
+.text-display-lg {
+  font-size: 56px;
+  line-height: 62px;
+  letter-spacing: -1.2px;
+  font-weight: 600;
+}
+
+.text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.6px;
+  font-weight: 600;
+}
+
+.text-display-md {
+  font-size: 40px;
+  line-height: 46px;
+  letter-spacing: -0.8px;
+  font-weight: 600;
+}
+
+.text-display-md-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.4px;
+  font-weight: 600;
+}
+
+.text-headline-md {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.2px;
+  font-weight: 500;
+}
+
+.text-title-lg {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+
+.text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+.text-body-lg {
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 15px;
+  line-height: 23px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 13px;
+  line-height: 19px;
+  letter-spacing: 0.1px;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+.text-label-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.1px;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+.text-mono-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+
+.text-mono-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

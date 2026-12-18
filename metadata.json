@@ -1,0 +1,6 @@
+{
+  "name": "AGROW",
+  "description": "Place de marché B2B agroalimentaire reliant fournisseurs et acheteurs, du frais au sec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
